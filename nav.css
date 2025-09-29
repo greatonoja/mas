@@ -1,0 +1,113 @@
+/* Base / Desktop (default PC view) */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  width: 100%;
+  background-color: rgb(33, 189, 77); /* header background */
+}
+
+.logo a {
+  font-size: 1.8rem;
+  text-decoration: none;
+  color: rgb(252, 255, 253);
+}
+
+.nav-menu {
+  /* On PC: show normally */
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 2rem; /* spacing between links */
+}
+
+.nav-list li a {
+  font-size: 14px;
+  font-weight: bold;
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s ease, border-bottom 0.3s ease;
+}
+
+.nav-list li a:hover {
+  color: #ffcc00;
+  border-bottom: 2px solid #ffcc00;
+}
+
+/* Hamburger (hidden on PC by default) */
+.hamburger {
+  display: none;  /* hidden on desktop */
+  flex-direction: column;
+  cursor: pointer;
+  gap: 4px;
+  background: transparent; /* transparent background */
+  border: none;
+}
+
+.hamburger .bar {
+  display: block;
+  width: 25px;
+  height: 3px;
+  background-color: rgb(33, 189, 77);
+  transition: all 0.3s ease;
+}
+
+/* === Mobile only (≤768px) === */
+@media (max-width: 768px) {
+  .hamburger {
+    display: flex;
+    z-index: 1001;
+  }
+
+  .nav-menu {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 220px;       /* sidebar width */
+    height: 100vh;
+    background-color: rgba(18, 18, 30, 0.95); /* semi-transparent dark */
+    transform: translateX(100%); /* hidden by default */
+    transition: transform 0.3s ease-in-out;
+    z-index: 1000;
+    padding-top: 70px; /* space for header */
+  }
+
+  .nav-menu.active {
+    transform: translateX(0); /* slides in */
+  }
+
+  .nav-list {
+    flex-direction: column;
+    gap: 1.5rem;
+    align-items: flex-start;
+    padding: 1rem 1.5rem;
+  }
+
+  .nav-list li a {
+    font-size: 20px;
+    font-weight: bold;
+    text-align: left;
+    color: #fff;
+    width: 100%;
+  }
+}
+
+/* Phone fine-tuning (≤480px) */
+@media (max-width: 480px) {
+  .header {
+    padding: 0.8rem 1rem;
+  }
+  .logo a {
+    font-size: 1.5rem;
+  }
+  .nav-list li a {
+    font-size: 18px;
+  }
+  .hamburger .bar {
+    width: 20px;
+    height: 2.5px;
+  }
+}

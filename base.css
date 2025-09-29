@@ -1,0 +1,202 @@
+/* css/base.css - shared styles (lowercase copy for case-sensitive servers) */
+* { box-sizing: border-box; margin:0; padding:0; }
+html,body { height:100%; }
+body {
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(180deg,#081224,#0b1220);
+  color: #e7eef6;
+  line-height:1.45;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  
+}
+
+/* Design tokens */
+:root{
+  --container-width:1120px;
+  --accent:#10b981;
+  --accent-2:#22c55e;
+  --muted:#192a45;
+  --card:#070a0f;
+  --border:#202f3b;
+  --glass: rgba(241, 232, 232, 0.03);
+}
+
+/* layout utility */
+.container { width: min(var(--container-width), 92%); margin: 0 auto; }
+.center { text-align:center; }
+
+/* Header / nav */
+.site-header {
+  position: sticky; top:0; z-index:100;
+  background: linear-gradient(180deg, rgba(237, 237, 239, 0.7), rgba(245, 245, 249, 0.7));
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(8px);
+  text-decoration: none;
+}
+.nav-wrap{ display:flex; align-items:center; justify-content:space-between; padding:14px 0; text-decoration: none; }
+.brand{ display:flex; align-items:center; gap:.6rem; font-weight:700; font-size:1.05rem; color:#e8f3ee; }
+.brand .logo {
+  width:40px;height:40px;border-radius:8px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--accent),var(--accent-2)); color:#355148; font-weight:900;
+}
+
+/* nav items */
+.nav ul { display:flex; gap:1.1rem; align-items:center; }
+.nav a { color:var(--muted); padding:.5rem .6rem; border-radius:6px; font-weight:600; }
+.nav a:hover, .nav a.active { color:#fff; background: rgba(255,255,255,0.03); }
+
+/* nav toggle (mobile) */
+.nav-toggle{ display:none; background:none; border:0; cursor:pointer; }
+.nav-toggle span{ display:block; height:2px; width:22px; background: #e6eef6; margin:5px 0; border-radius:2px; }
+
+/* Buttons */
+.btn{
+  display:inline-block; padding:.65rem 1rem; border-radius:10px; font-weight:700;
+  background: linear-gradient(90deg,var(--accent),var(--accent-2));
+  color:#042018; box-shadow: 0 10px 20px rgba(12,30,24,0.15);
+}
+.btn--outline{
+  background:transparent; border:1px solid rgba(255,255,255,0.06); color: var(--accent);
+}
+.btn--small{ padding:.4rem .7rem; font-size:.95rem; }
+
+/* Sections */
+.section{ padding: clamp(36px, 6vw, 88px) 0; }
+.section--alt{ background: rgba(255,255,255,0.01); }
+
+/* headings */
+.section__title{ font-size: clamp(1.4rem, 2.6vw, 2rem); margin-bottom: .9rem; color:#e9f3fb; }
+.lead{ color:var(--muted); font-size:1rem; }
+
+/* cards grid */
+.grid{ display:grid; gap:1.2rem; }
+.cards{ grid-template-columns: repeat(3, 1fr); }
+.card{
+  background: var(--card); border: 1px solid var(--border); border-radius:12px; overflow:hidden;
+  box-shadow: 0 8px 24px rgba(2,6,23,0.45);
+}
+
+/* footer */
+.site-footer{ border-top:1px solid var(--border); padding:16px 0; color:var(--muted); }
+
+
+html,body { height:100%; }
+body {
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(180deg,#081224,#0b1220);
+  color: #e7eef6;
+  line-height:1.45;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  
+}
+
+/* Design tokens */
+:root{
+  --container-width:1120px;
+  --accent:#10b981;
+  --accent-2:#22c55e;
+  --muted:#9aa7bb;
+  --card:#05070c;
+  --border:#465175;
+  --glass: rgba(255,255,255,0.03);
+}
+
+/* layout utility */
+.container { width: min(var(--container-width), 92%); margin: 0 auto; }
+.center { text-align:center; }
+
+/* Header / nav */
+.site-header {
+  position: sticky; top:0; z-index:100;
+  background: #141d2d;
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(8px);
+  text-decoration: none;
+}
+.nav-wrap{ display:flex; align-items:center; justify-content:space-between; padding:14px 0; text-decoration: none; }
+.brand{ display:flex; align-items:center; gap:.6rem; font-weight:700; font-size:1.05rem; color:#e8f3ee; }
+.brand .logo {
+  width:40px;height:40px;border-radius:8px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--accent),var(--accent-2)); color:#04120d; font-weight:900;
+}
+
+/* nav items */
+.nav ul { display:flex; gap:1.1rem; align-items:center; }
+.nav a { color:var(--muted); padding:.5rem .6rem; border-radius:6px; font-weight:600; }
+.nav a:hover, .nav a.active { color:#fff; background: rgba(252, 251, 251, 0.03); }
+
+/* nav toggle (mobile) */
+.nav-toggle{ display:none; background:none; border:0; cursor:pointer; }
+.nav-toggle span{ display:block; height:2px; width:22px; background: #e6eef6; margin:5px 0; border-radius:2px; }
+
+/* Buttons */
+.btn{
+  display:inline-block; padding:.65rem 1rem; border-radius:10px; font-weight:700;
+  background: linear-gradient(90deg,var(--accent),var(--accent-2));
+  color:#042018; box-shadow: 0 10px 20px rgba(12,30,24,0.15);
+}
+.btn--outline{
+  background:transparent; border:1px solid rgba(255,255,255,0.06); color: var(--accent);
+}
+.btn--small{ padding:.4rem .7rem; font-size:.95rem; }
+
+/* Sections */
+.section{ padding: clamp(36px, 6vw, 88px) 0; }
+.section--alt{ background: rgba(255,255,255,0.01); }
+
+/* headings */
+.section__title{ font-size: clamp(1.4rem, 2.6vw, 2rem); margin-bottom: .9rem; color:#e9f3fb; }
+.lead{ color:var(--muted); font-size:1rem; }
+
+/* cards grid */
+.grid{ display:grid; gap:1.2rem; }
+.cards{ grid-template-columns: repeat(3, 1fr); }
+.card{
+  background: var(--card); border: 1px solid var(--border); border-radius:12px; overflow:hidden;
+  box-shadow: 0 8px 24px rgba(2,6,23,0.45);
+}
+
+/* footer */
+.site-footer{ border-top:1px solid var(--border); padding:16px 0; color:var(--muted); }
+
+/* Default image styling */
+.hero-image img {
+  max-width: 90%;
+  height: auto;
+  display: block;
+  margin-top: 10px;
+  border-radius: 8px; /* optional */
+  object-fit: cover;
+}
+
+/* Desktop hero layout (side by side) */
+.hero .container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.hero-image {
+  justify-self: end; /* push image to the right end */
+}
+
+/* Mobile: stack text and image vertically */
+@media (max-width: 768px) {
+  .hero .container {
+    grid-template-columns: 1fr; /* one column */
+    text-align: center;
+  }
+
+  .hero-image {
+    justify-self: center; /* reset to center on mobile */
+  }
+
+  .hero-image img {
+    width: 80%;
+    margin: 20px auto; /* center image */
+  }
+}
+

@@ -1,0 +1,44 @@
+/* css/about.css */
+.section { padding-top:48px; padding-bottom:48px; }
+aside img  
+article h1 { font-size:2rem; }
+/* Default image styling */
+aside img {
+  max-width: 100%;
+  height: 320px;
+  display: block;
+  margin-top: 10px;
+  border-radius: 8px; /* optional */
+  object-fit: cover;
+}
+
+/* Desktop hero layout (side by side) */
+aside img {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: center
+  ;
+}
+
+aside img {
+  justify-self: left; /* push image to the right end */
+}
+
+/* Mobile: stack text and image vertically */
+@media (max-width: 768px) {
+  aside img {
+    grid-template-columns: 1fr; /* one column */
+    text-align: center;
+  }
+
+  aside img {
+    justify-self: center; /* reset to center on mobile */
+  }
+
+  aside img {
+    width: 80%;
+    margin: 20px auto; /* center image */
+  }
+}
+
